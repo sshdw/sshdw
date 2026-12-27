@@ -1,9 +1,10 @@
 <div>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 1039px)" srcset="./assets/halftone-small-still.svg"/>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/halftone-still.svg"/>
-  <source media="(max-width: 1039px)" srcset="./assets/halftone-small.svg"/>
-  <img src="./assets/halftone.svg" alt="sshdw — Desktop apps and AI tools" width="100%"/>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1039px)" srcset="./assets/ripple-compact-still.png"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ripple-still.png"/>
+  <source type="image/avif" media="(max-width: 1039px)" srcset="./assets/ripple-compact.avif"/>
+  <source type="image/avif" srcset="./assets/ripple.avif"/>
+  <img src="./assets/ripple-still.png" alt="sshdw — Desktop apps and AI tools" width="100%"/>
 </picture>
 <a href="https://github.com/sshdw/Nexora"><picture>
   <source media="(max-width: 1039px) and (prefers-color-scheme: dark)" srcset="./assets/mono/small-nexora-dark.svg"/>
