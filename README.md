@@ -1,30 +1,25 @@
-<p align="center">
-  <img src="./assets/midwinter.svg" alt="sshdw — a snowy cabin by a mountain lake at night" width="100%"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sshdw/Nexora"><picture>
-    <source media="(max-width: 580px), (min-width: 768px) and (max-width: 870px)" srcset="./assets/nexora-mini.svg"/>
-    <source media="(max-width: 1279px)" srcset="./assets/nexora-row.svg"/>
-    <img src="./assets/nexora.svg" alt="Nexora — Desktop AI chat with local history and agent runs."/></picture></a>
-  <a href="https://github.com/sshdw/agent-workspace"><picture>
-    <source media="(max-width: 580px), (min-width: 768px) and (max-width: 870px)" srcset="./assets/workspace-mini.svg"/>
-    <source media="(max-width: 1279px)" srcset="./assets/workspace-row.svg"/>
-    <img src="./assets/workspace.svg" alt="Agent Workspace — A self-hosted team hub for people and AI agents."/></picture></a>
-  <a href="https://github.com/sshdw/lng"><picture>
-    <source media="(max-width: 580px), (min-width: 768px) and (max-width: 870px)" srcset="./assets/lng-mini.svg"/>
-    <source media="(max-width: 1279px)" srcset="./assets/lng-row.svg"/>
-    <img src="./assets/lng.svg" alt="LNG — Switch keyboard layouts at the text cursor on Windows."/></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://soundcloud.com/eroxa1111"><picture>
-    <source media="(max-width: 580px), (min-width: 768px) and (max-width: 870px)" srcset="./assets/tape-mini.svg"/>
-    <img src="./assets/tape.svg" alt="Listen to eroxa1111 on SoundCloud"/></picture></a>
-</p>
-
+<div>
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.svg"/>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sshdw/sshdw/output/github-contribution-grid-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/sshdw/sshdw/output/github-contribution-grid-snake.svg" width="100%" alt="Snake on my GitHub contribution graph"/>
-</picture>
+  <source media="(max-width: 1039px) and (prefers-color-scheme: dark)" srcset="./assets/small-head-dark.svg"/>
+  <source media="(max-width: 1039px)" srcset="./assets/small-head.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/signal-dark.svg"/>
+  <img src="./assets/signal.svg" alt="sshdw — Desktop apps and AI tools" width="100%"/></picture>
+<a href="https://github.com/sshdw/Nexora"><picture>
+  <source media="(max-width: 1039px) and (prefers-color-scheme: dark)" srcset="./assets/small-nexora-dark.svg"/>
+  <source media="(max-width: 1039px)" srcset="./assets/small-nexora.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-nexora-dark.svg"/>
+  <img src="./assets/link-nexora.svg" alt="Nexora — Desktop AI chat with local history" width="100%"/></picture></a>
+<a href="https://github.com/sshdw/agent-workspace"><picture>
+  <source media="(max-width: 1039px) and (prefers-color-scheme: dark)" srcset="./assets/small-agents-dark.svg"/>
+  <source media="(max-width: 1039px)" srcset="./assets/small-agents.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-agents-dark.svg"/>
+  <img src="./assets/link-agents.svg" alt="Agent Workspace — A self-hosted hub for teams and AI agents" width="100%"/></picture></a>
+<a href="https://github.com/sshdw/lng"><picture>
+  <source media="(max-width: 1039px) and (prefers-color-scheme: dark)" srcset="./assets/small-layout-dark.svg"/>
+  <source media="(max-width: 1039px)" srcset="./assets/small-layout.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-layout-dark.svg"/>
+  <img src="./assets/link-layout.svg" alt="LNG — Switch keyboard layouts at the cursor" width="100%"/></picture></a>
+<a href="https://soundcloud.com/eroxa1111"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sound-dark.svg"/>
+  <img src="./assets/sound.svg" alt="SoundCloud · eroxa1111"/></picture></a>
+</div>
